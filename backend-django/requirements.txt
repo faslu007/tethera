@@ -1,0 +1,12 @@
+Django==5.2
+djangorestframework
+pyyaml
+django-cors-headers
+python-dotenv
+psycopg[binary]
+boto3
+pandas
+drf-spectacular
+djangorestframework-simplejwt
+django-filter
+django-storages
